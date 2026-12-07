@@ -2,7 +2,14 @@
     "files.exclude": {
         "**/*.class": true
     },
+<<<<<<< HEAD
     "java.debug.settings.onBuildFailureProceed": true,
     "java.project.sourcePaths": ["."],
     "java.project.outputPath": "out"
+=======
+    "java.project.sourcePaths": [
+        "."
+    ],
+    "java.project.outputPath": "bin"
+>>>>>>> 5e2dd5797dfb697374aff617b47ad07b059e4ac4
 }
