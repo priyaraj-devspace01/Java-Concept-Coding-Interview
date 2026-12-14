@@ -1,6 +1,8 @@
+
 import java.util.Scanner;
 
 class Class01SwapwithutThirdVariable {
+
     static Scanner sc = new Scanner(System.in);
 
     public static void main(String[] args) {
@@ -31,7 +33,6 @@ class Class01SwapwithutThirdVariable {
         System.out.println(nthFibTerm);
 
         // printNthFibForN();
-
         boolean palindromeCheck = isPalindrome(121);
         if (palindromeCheck) {
             System.out.println("it's a palindrome number ");
@@ -113,7 +114,6 @@ class Class01SwapwithutThirdVariable {
     }
 
     // PR-09) Calculate the simple interest and compound interest
-
     public static double calc_SI(double principal, double rate, double time) {
         return (principal * time * rate) / 100.0;
     }
@@ -131,12 +131,13 @@ class Class01SwapwithutThirdVariable {
     // 2. Conditionals---
     // PR-01)
     public static String classifyTriangle(double a, double b, double c) {
-        if (a == b && b == c)
-            return "Equilateral";
-        else if (a == b || b == c || a == c)
-            return "Isosceles";
-        else
+        if (a == b && b == c) {
+            return "Equilateral"; 
+        }else if (a == b || b == c || a == c) {
+            return "Isosceles"; 
+        }else {
             return "Scalene";
+        }
     }
 
     // PR-02) Check Leap year validation
@@ -222,11 +223,13 @@ class Class01SwapwithutThirdVariable {
 
     // PR-05) Check if a number is prime or not
     public static boolean isPrime(int n) {
-        if (n < 2)
+        if (n < 2) {
             return false;
+        }
         for (int i = 2; i * i <= n; i++) {
-            if (n % i == 0)
+            if (n % i == 0) {
                 return false;
+            }
         }
         return true;
     }
@@ -247,15 +250,15 @@ class Class01SwapwithutThirdVariable {
      * we need to iterate upto sqrt(n)only
      * 
      */
-
     public static boolean isPrimeIterativeOptimize(int n) {
         if (n < 2) {
             return false;
         }
 
         for (int i = 2; i * i <= n; i++) {
-            if (n % i == 0)
+            if (n % i == 0) {
                 return false;
+            }
 
         }
         return true;
@@ -400,27 +403,50 @@ class Class01SwapwithutThirdVariable {
      * smaller than the larger number
      */
     public static int findLCM(int a, int b) {
-           int max = Math.max(a, b);
-           int gcd = 1;
-           int i =1;
+        int max = Math.max(a, b);
+        int gcd = 1;
+        int i = 1;
 
-           while(true)
-           {
-             max*=i;
-            
+        while (true) {
+            max *= i;
 
-             if(max % a ==0 && max %b ==0)
-             {
-                 gcd = max;
-                 
-             }
-             else{
+            if (max % a == 0 && max % b == 0) {
+                gcd = max;
+
+            } else {
                 break;
-             }
-           }
-           return gcd;
-          
-       
+            }
+        }
+        return gcd;
+
     }
+
+    /*
+    count the vowels and consonants in a string
+
+
+
+    String s = "programming";
+    String vowels = "aeiou";
+    int count = 0;
+
+   // vowels count
+   for (int i = 0; i < s.length(); i++) {
+    if (vowels.indexOf(Character.toLowerCase(s.charAt(i))) != -1) {
+        count++;
+    }
+}
+    System.out.println("Vowels: " + count);
+
+    // consonants count
+    for (int i = 0; i < s.length(); i++) {
+    if (vowels.indexOf(Character.toLowerCase(s.charAt(i))) == -1
+        && Character.isLetter(s.charAt(i))) {
+        count++;
+    }
+}
+
+    System.out.println (
+    "Consonants: " + count); */
 
 }
