@@ -6,5 +6,11 @@
     "java.project.sourcePaths": [
         "."
     ],
-    "java.project.outputPath": "bin"
+    "java.project.outputPath": "bin",
+    "code-runner.runInTerminal": true,
+    "code-runner.fileDirectoryAsCwd": false,
+    "code-runner.executorMap": {
+        "java": "cd \"$workspaceRoot\" && class_name=$(sed -n 's/^package[[:space:]]*\\([^;]*\\);.*/\\1/p' $relativeFileName).$fileNameWithoutExt && javac -d bin $relativeFileName && java -cp bin $class_name"
+    },
+    "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx4G -Xms100m -Xlog:disable"
 }
